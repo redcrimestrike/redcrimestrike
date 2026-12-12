@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, ich bin redcrimestrike 👋
 
-<!--
-**redcrimestrike/redcrimestrike** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich entwickle praktische Tools, die dir im Alltag helfen. Am liebsten mit meinem Workbuddy **Claude**.
 
-Here are some ideas to get you started:
+> *„Wir sehen die Sonne nur dann nicht mehr, wenn wir aufgehört haben, auf der richtigen Seite zu stehen.“*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Aktuelles Projekt
+* **[Bunker: Nautilus](https://github.com/redcrimestrike/bunker-nautilus)** – Ein umfassendes Dashboard für deinen Raspberry Pi.
+
+---
+
+### 🛠️ Womit ich arbeite
+* **Sprachen & Web:** Python, HTML
+* **Workflow & AI:** Claude Code
+* **Hardware:** Raspberry Pi & mein PC
